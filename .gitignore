@@ -7,3 +7,4 @@ venv/
 *.sqlite3
 .env
 .streamlit/secrets.toml
+lab_micro_cq.py
