@@ -22,19 +22,15 @@ internet, use o Streamlit Community Cloud com um PostgreSQL hospedado.
 
 1. Crie um banco PostgreSQL (por exemplo, no Neon) e copie a URL de conexão.
 2. Crie no GitHub o repositório público `lab-micro-cq-app`.
-3. Na pasta do projeto, envie o código para o repositório novo:
+3. Na pasta do projeto, envie o commit já preparado para o repositório novo:
 
    ```powershell
-   git add .
-   git status
-   git commit -m "Preparar app CQ Micro para publicação"
    git branch -M main
    git remote add origin https://github.com/Caiobe/lab-micro-cq-app.git
    git push -u origin main
    ```
 
-   Confira o `git status` antes do commit: arquivos `.db`, `venv` e segredos
-   devem estar ignorados.
+   O banco local, o ambiente virtual e os segredos estão ignorados pelo Git.
 4. No <https://share.streamlit.io>, entre com GitHub e crie um app apontando
    para `Caiobe/lab-micro-cq-app`, branch `main`, arquivo `app.py`.
 5. Em **App settings → Secrets**, configure:
